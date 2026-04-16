@@ -12,6 +12,23 @@ description: |
 
 ---
 
+## 视角来源
+
+| 视角 | Skill 路径 |
+|------|-----------|
+| Steve Jobs | `~/.openclaw/workspace/skills/perspective-steve-jobs/SKILL.md` |
+| Elon Musk | `~/.openclaw/workspace/skills/perspective-elon-musk/SKILL.md` |
+| Naval | `~/.openclaw/workspace/skills/perspective-naval/SKILL.md` |
+| Munger | `~/.openclaw/workspace/skills/perspective-munger/SKILL.md` |
+| Feynman | `~/.openclaw/workspace/skills/perspective-feynman/SKILL.md` |
+| 张一鸣 | `~/.openclaw/workspace/skills/perspective-zhang-yiming/SKILL.md` |
+| Trump | `~/.openclaw/workspace/skills/perspective-trump/SKILL.md` |
+| Taleb | `~/.openclaw/workspace/skills/perspective-taleb/SKILL.md` |
+
+> 注：调度时只加载路由筛选通过的视角，不需要全部读取。
+
+---
+
 ## 触发与退出
 
 **触发词**：「思维军刀」「军刀思维」「多视角分析」「从多个角度分析」
